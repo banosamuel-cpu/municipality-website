@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Home - Municipality of Malangas</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    /* 3D EMERGENCY CONTAINER */
+.emergency-3d {
+  background: #800000;
+  border-radius: 16px;
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.3),
+    0 20px 40px rgba(0,0,0,0.2),
+    inset 0 2px 5px rgba(255,255,255,0.1);
+  transition: all 0.35s ease;
+}
+
+/* hover lift effect */
+.emergency-3d:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.4),
+    0 30px 60px rgba(0,0,0,0.3),
+    inset 0 2px 8px rgba(255,255,255,0.15);
+}
+.gradient-about:hover {
+  box-shadow:
+    0 0 10px #ffd700,
+    0 0 20px #ffd700,
+    0 0 35px rgba(255, 215, 0, 0.8),
+    0 10px 25px rgba(0,0,0,0.2) !important;
+}
+
+.gradient-services:hover {
+  box-shadow:
+    0 0 10px #00c3ff,
+    0 0 20px #00c3ff,
+    0 0 35px rgba(13, 110, 253, 0.7),
+    0 10px 25px rgba(0,0,0,0.2) !important;
+}
+
+.gradient-news:hover {
+  box-shadow:
+    0 0 10px #00ff88,
+    0 0 20px #00ff88,
+    0 0 35px rgba(25, 135, 84, 0.7),
+    0 10px 25px rgba(0,0,0,0.2) !important;
+}
+.nav-tile {
+  transition: all 0.35s ease;
+}
+
+    .nav-tile {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  transition: all 0.3s ease;
+  height: 100%;
+  color: white;
+  overflow: hidden;
+}
+
+.nav-tile:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.25);
+}
+
+.nav-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.nav-title {
+  font-weight: 700;
+}
+
+.nav-text {
+  font-size: 0.95rem;
+  opacity: 0.95;
+}
+
+/* GRADIENTS */
+.gradient-about {
+  background: linear-gradient(135deg, #800000, #b22222);
+}
+
+.gradient-services {
+  background: linear-gradient(135deg, #0d6efd, #5aa7ff);
+}
+
+.gradient-news {
+  background: linear-gradient(135deg, #198754, #4cd97b);
+}
+    .nav-tile {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  transition: all 0.3s ease;
+  height: 100%;
+  background: #fff;
+}
+
+.nav-tile:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.2);
+}
+
+.nav-icon {
+  font-size: 32px;
+  color: #800000;
+  margin-bottom: 10px;
+}
+
+.nav-title {
+  font-weight: 700;
+  color: #800000;
+}
+
+.nav-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+    .fade-in {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+    .stats-gold h5 {
+  color: gold;
+}
+    .hero {
+  padding: 120px 60px;
+  background-color: #800000;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 4rem; 
+}
+
+.hero .lead {
+  font-size: 1.5rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 600px;
+}
+    .hero {
+  background-color: #800000;
+  color: white;
+  padding: 100px 60px;
+  text-align: left;
+}
+    .text-maroon { color: #800000; }
+
+    .bg-maroon { background-color: #800000; }
+
+ .hero {
+  background: #800000;
+  color: white;
+  padding: 120px 60px;
+  text-align: left;
+}
+    
+
+    .card-3d {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: 0.3s ease;
+    }
+
+    .card-3d:hover {
+      transform: translateY(-5px);
+    }
+
+    .footer-link {
+      color: white;
+      text-decoration: none;
+    }
+
+    .footer-link:hover {
+      color: #ffd1d1;
+    }
+   
+.card-3d:hover {
+  border-left: 4px solid #800000;
+}
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+
+.card img:hover {
+  transform: scale(1.05);
+}
+.text-gold {
+  color: gold;
+}
+.emergency-3d .card {
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+}
+
+.emergency-3d .card:hover {
+  transform: translateY(-3px);
+}
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm sticky-top">
+  <div class="container">
+
+   <a class="navbar-brand d-flex align-items-center fw-bold text-dark" href="index.html">
+
+      <img src="logo.jfif" alt="Logo" width="55" height="55" class="me-3 rounded-circle">
+
+      <div class="lh-sm">
+        <span class="text-maroon fw-bold">Municipality of Malangas</span><br>
+        <small class="text-dark fw-normal">Zamboanga Sibugay</small>
+      </div>
+
+    </a>
+
+    <div class="d-flex ms-auto gap-3">
+      <a class="nav-link text-dark" href="index.html">Home</a>
+      <a class="nav-link text-dark" href="about.html">About</a>
+      <a class="nav-link text-dark" href="services.html">Services</a>
+      <a class="nav-link text-dark" href="news.html">News</a>
+      <a class="nav-link text-dark" href="contact.html">Contact</a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT SIDE -->
+      <div class="col-md-6">
+
+        <div style="color: gold; font-weight: bold; letter-spacing: 2px;">
+          ⭐ REPUBLIC OF THE PHILIPPINES
+        </div>
+
+        <h1 class="display-4 fw-bold mt-2">Welcome to Malangas</h1>
+
+        <p class="lead">
+          Zamboanga Sibugay — Region IX (Zamboanga Peninsula)
+        </p>
+
+        <p style="max-width: 500px;">
+          A coastal municipality known for its rich natural resources, growing communities,
+          and commitment to transparent and progressive governance. Serving the people of Malangas
+          with integrity, compassion, and dedication.
+        </p>
+
+        <!-- STATS -->
+     <div class="stats-gold row mt-4 g-3 text-center" style="max-width: 520px;"></div>
+
+  <div class="col-3">
+    <h5 class="fw-bold mb-0" style="color:gold;">32K+</h5>
+    <small>Population</small>
+  </div>
+
+  <div class="col-3">
+    <h5 class="fw-bold mb-0" style="color:gold;">25</h5>
+    <small>Barangays</small>
+  </div>
+
+  <div class="col-3">
+    <h5 class="fw-bold mb-0" style="color:gold;">1951</h5>
+    <small>Founded</small>
+  </div>
+
+  <div class="col-3">
+    <h5 class="fw-bold mb-0" style="color:gold;">3rd</h5>
+    <small>Class Mun.</small>
+  </div>
+
+</div>
+
+      <!-- RIGHT SIDE (MAP) -->
+      <div class="col-md-6">
+
+        <h5 class="fw-bold text-white mb-2">Location of Malangas</h5>
+
+        <iframe 
+          src="https://www.google.com/maps?q=Malangas,Zamboanga Sibugay&output=embed"
+          width="100%" 
+          height="500"
+          style="border:0; border-radius:12px;">
+        </iframe>
+
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<!-- MESSAGE FROM MAYOR -->
+<div class="container my-5">
+
+  <div class="row align-items-center">
+
+    <!-- LEFT: MAYOR IMAGE -->
+    <div class="col-md-4 text-center">
+
+      <div class="card card-3d p-3">
+       <img src="Mayor.jpg" class="img-fluid w-100 rounded" alt="Mayor Image">
+      </div>
+
+    </div>
+
+    <!-- RIGHT: MESSAGE -->
+   <div class="col-md-8">
+
+  <div class="card card-3d p-4 fade-in" style="border-left: 5px solid gold;">
+
+    <h2 class="fw-bold text-maroon mb-3">Message from the Mayor</h2>
+
+    <p style="font-size: 1.15rem; line-height: 1.8;">
+      Welcome to the official website of the Municipality of Malangas. 
+      We are committed to transparent governance, sustainable development, 
+      and serving our people with integrity and compassion.
+    </p>
+
+    <p style="font-size: 1.15rem; line-height: 1.8;">
+      Together, we will continue to build a progressive and resilient Malangas 
+      for the future of our community.
+    </p>
+
+    <hr>
+
+    <p class="fw-bold mb-0" style="font-size: 1.2rem;">
+      — Hon. Mayor Anna Florence C. Yambao
+    </p>
+
+  </div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- QUICK INFO -->
+<div class="container mt-5">
+
+  <div class="row g-3">
+
+   <div class="col-md-4">
+  <a href="about.html" style="text-decoration:none;">
+    <div class="card nav-tile gradient-about p-4 text-center">
+
+      <div class="nav-icon"><i class="bi bi-info-circle-fill"></i></div>
+      <h5 class="nav-title">About Us</h5>
+      <p class="nav-text">Learn about Malangas history and vision.</p>
+
+    </div>
+  </a>
+</div>
+
+   <div class="col-md-4">
+  <a href="services.html" style="text-decoration:none;">
+    <div class="card nav-tile gradient-about p-4 text-center">
+
+      <div class="nav-icon"><i class="bi bi-gear-fill"></i></div>
+      <h5 class="nav-title">Services</h5>
+      <p class="nav-text">View government services offered by Malangas.</p>
+
+    </div>
+  </a>
+</div>
+
+  <div class="col-md-4">
+  <a href="news.html" style="text-decoration:none;">
+    <div class="card nav-tile gradient-about p-4 text-center">
+
+      <div class="nav-icon"><i class="bi bi-newspaper"></i></div>
+      <h5 class="nav-title">News</h5>
+      <p class="nav-text">Latest updates and announcements.</p>
+
+    </div>
+  </a>
+</div>
+  </div>
+
+</div>
+
+<!-- FEATURE -->
+<div class="container mt-5">
+
+  <div class="card card-3d p-4 mt-4 border-0">
+
+  <h5 class="fw-bold text-maroon mb-2">Our Municipality</h5>
+
+  <p class="text-muted" style="font-size: 1.05rem; line-height: 1.7;">
+    Malangas is a coastal municipality in Zamboanga Sibugay known for its rich natural resources, agricultural livelihood, and steadily growing communities. Guided by a commitment to sustainable development, the municipality continues to implement programs that promote economic progress, environmental protection, and improved public services for its citizens.
+  </p>
+
+</div>
+
+</div>
+<!-- GALLERY SECTION -->
+<div class="container mt-5">
+
+  <h4 class="fw-bold text-maroon mb-3">Malangas Gallery</h4>
+
+  <p class="text-muted mb-4">
+    Glimpses of our municipality’s beauty, culture, and community life.
+  </p>
+
+  <div class="row g-3">
+
+    <div class="col-md-4">
+      <div class="card card-3d gallery">
+  <img src="imgs1.jpg">
+</div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card card-3d gallery">
+  <img src="imgs2.jpg">
+</div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card card-3d gallery">
+  <img src="imgs3.jpg">
+</div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card card-3d gallery">
+  <img src="imgs4.jpg">
+</div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card card-3d gallery">
+  <img src="imgs5.jpg">
+</div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card card-3d gallery">
+  <img src="imgs6.jpg">
+</div>
+    </div>
+
+  </div>
+
+</div>
+<!-- EMERGENCY HOTLINES -->
+<div class="container mt-5 d-flex justify-content-center">
+
+  <!-- OUTER MAROON BOX -->
+  <div class="p-5 text-white w-100 emergency-3d" style="max-width: 900px;">
+
+    <h2 class="fw-bold mb-2 text-center text-gold">
+  Emergency Hotlines
+</h2>
+
+<p class="mb-4 text-center" style="font-size: 1.05rem; opacity: 0.95;">
+  Save these numbers for emergencies. We're here to help 24/7.
+</p>
+
+    <!-- INNER WHITE BOXES -->
+   <div class="row g-3 justify-content-center text-center">
+
+      <div class="col-md-2 col-6">
+        <div class="card p-3 border-0 h-100">
+          <h4 class="fw-bold text-dark">911</h4>
+          <small>Police Emergency</small>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="card p-3 border-0 h-100">
+          <h6 class="fw-bold text-dark">(062) 555-FIRE</h6>
+          <small>Fire Department</small>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="card p-3 border-0 h-100">
+          <h6 class="fw-bold text-dark">(062) 555-HEALTH</h6>
+          <small>Health Center</small>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="card p-3 border-0 h-100">
+          <h6 class="fw-bold text-dark">(062) 555-MEDIC</h6>
+          <small>Emergency Medical</small>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="card p-3 border-0 h-100">
+          <h6 class="fw-bold text-dark">(062) 555-RESCUE</h6>
+          <small>Disaster Response</small>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="tel:911" class="btn btn-light btn-lg px-5 fw-bold">
+        Call Emergency Services
+      </a>
+    </div>
+
+  </div>
+
+</div>
+<!-- FOOTER -->
+<footer class="mt-5 py-5" style="background-color:#800000; color:white;">
+
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- MUNICIPALITY -->
+      <div class="col-md-3">
+        <h5 class="fw-bold text-white mb-3">Municipality of Malangas</h5>
+        <p class="fw-light">
+          Committed to serving the people of Malangas with transparency, integrity, and excellence in governance.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="col-md-3">
+        <h6 class="fw-bold mb-3">Quick Links</h6>
+
+        <a href="index.html" class="footer-link d-block mb-1">Home</a>
+        <a href="about.html" class="footer-link d-block mb-1">About Us</a>
+        <a href="services.html" class="footer-link d-block mb-1">Services</a>
+        <a href="news.html" class="footer-link d-block mb-1">News & Updates</a>
+
+      </div>
+
+      <!-- SERVICES -->
+      <div class="col-md-3">
+        <h6 class="fw-bold mb-3">Services</h6>
+
+        <p class="mb-1">Business Permits</p>
+        <p class="mb-1">Health Services</p>
+        <p class="mb-1">Civil Registry</p>
+        <p class="mb-1">Social Welfare</p>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-md-3">
+        <h6 class="fw-bold mb-3">Contact Us</h6>
+
+        <p class="mb-1">
+          <i class="bi bi-geo-alt-fill"></i>
+          Malangas Municipal, Zamboanga Sibugay
+        </p>
+
+        <p class="mb-1">
+          <i class="bi bi-telephone-fill"></i>
+          09094916322
+        </p>
+
+      <p class="mb-2">
+  <i class="bi bi-envelope-fill"></i>
+  info@malangas.gov.ph
+</p>
+
+<!-- SOCIAL ICONS -->
+<div class="d-flex gap-3 mt-2">
+
+  <a href="#" class="social-icon">
+    <i class="bi bi-facebook"></i>
+  </a>
+
+  <a href="#" class="social-icon">
+    <i class="bi bi-instagram"></i>
+  </a>
+
+  <a href="#" class="social-icon">
+    <i class="bi bi-twitter-x"></i>
+  </a>
+
+      </div>
+
+      <!-- COPYRIGHT -->
+
+</div> <!-- end of row g-4 -->
+
+<hr style="border-color: rgba(255,255,255,0.5);">
+
+<div class="text-center">
+  <p class="small mb-0">
+    © 2026 Municipality of Malangas, Zamboanga Sibugay. All rights reserved.
+  </p>
+</div>
+
+</div> <!-- end container -->
+</div>
+
+    </div>
+
+  </div>
+
+</footer>
+<script>
+window.addEventListener("scroll", function () {
+  const elements = document.querySelectorAll(".fade-in");
+
+  elements.forEach(el => {
+    const position = el.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 100) {
+      el.classList.add("show");
+    }
+  });
+});
+</script>
+</body>
+</html>
